@@ -89,8 +89,12 @@ Data.HEARTHSTONES = {
 	-- Quests / achievements --------------------------------------------
 	{ id = 257736, name = "Lightcalled Hearthstone", category = "quest", status = "available", expansion = "Midnight",
 		source = "Quest reward: March on Quel'Danas." },
+	{ id = 281136, name = "Hiveborne Hearthstone", category = "quest", status = "available", expansion = "Midnight", isNew = true,
+		source = "Quest reward: The Unbinding of Kith'ix (raid quest, 12.1.5)." },
 	{ id = 200630, name = "Ohn'ir Windsage's Hearthstone", category = "achievement", status = "available", expansion = "Dragonflight",
 		source = "Achievement: Honor Our Ancestors (Ohn'ahran Plains)." },
+	{ id = 288912, name = "Wood-Cursed Hearthstone", category = "achievement", status = "available", expansion = "Midnight", isNew = true,
+		source = "Achievement: The Tale Complete - finish all Talebound Storyteller Tales and the Final Confrontation on any difficulty." },
 	{ id = 210455, name = "Draenic Hologem", category = "quest", status = "available", expansion = "Dragonflight",
 		source = "Draenei heritage questline - final quest Our Path Forward. Draenei / Lightforged only.",
 		restrict = { race = { Draenei = true, LightforgedDraenei = true } } },
